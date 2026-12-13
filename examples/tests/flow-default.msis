@@ -1,0 +1,22 @@
+// Test Default Flow: no [Pages]: install-for, welcome, license, options, location, install, finish.
+[Setup]
+AppName=Test Default Flow
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={autopf}\MsisTestFlowDefault
+OutputBaseFilename=MsisTestFlowDefault
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+Backdrop=mica
+PrivilegesRequired=lowest
+PrivilegesRequiredOverridesAllowed=dialog
+UpgradeCode={B373BC53-D436-423F-8FE9-8A37B3D3530D}
+
+[Tasks]
+Name: desktopicon; Description: "Create a desktop icon"
+Name: startupicon; Description: "Start at login"; Flags: unchecked
+Name: extrafile; Description: "Install the extra file"; GroupDescription: "Optional"
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

@@ -1,0 +1,20 @@
+﻿[Setup]
+AppName=Test Run
+AppVersion=0.1.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestRun
+OutputBaseFilename=MsisTestRun
+OutputDir=out
+Compression=none
+LicenseFile=LICENSE.txt
+
+UpgradeCode={8C3FE787-2F63-489D-97CC-06E9BCA9AE5B}
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion
+
+[Run]
+Filename: "cmd.exe"; Parameters: "/c echo installed > ""{app}\install-ran.txt"""; Phase: install; Wait: yes; Flags: runhidden
+Filename: "cmd.exe"; Parameters: "/c echo post > ""{app}\post-ran.txt"""; Phase: postinstall; Wait: no; Flags: runhidden
+
+[UninstallRun]
+Filename: "cmd.exe"; Parameters: "/c echo bye"; Wait: yes; Flags: runhidden

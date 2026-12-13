@@ -1,0 +1,19 @@
+// Test Finish Options: finish page checkboxes: Notepad starts ticked, the second one starts empty. Tick and press Close.
+[Setup]
+AppName=Test Finish Options
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestFinishOptions
+OutputBaseFilename=MsisTestFinishOptions
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+Backdrop=mica
+UpgradeCode={61297A8B-E0B5-439F-A64C-1A83B9AF078B}
+
+[Run]
+Filename: "notepad.exe"; Parameters: "{app}\hello.txt"; Phase: finish; Description: "Open hello.txt in Notepad"
+Filename: "{app}\hello.txt"; Phase: finish; Description: "Open it with the default app"; Flags: unchecked
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

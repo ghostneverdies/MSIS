@@ -1,0 +1,17 @@
+// Download Large: Downloads 44 MB to show progress and speed; try Cancel midway.
+[Setup]
+AppName=Test Download Large
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestDownloadLarge
+OutputBaseFilename=MsisTestDownloadLarge
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+UpgradeCode={BD93A4E2-77DE-441F-9D39-F6134C296CD6}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion
+
+[Downloads]
+Url: "https://github.com/git-for-windows/git/releases/download/v2.45.0.windows.1/MinGit-2.45.0-64-bit.zip"; Sha256: "f607bbd459bae73369e6509fe849c4c48152f4d33b0021d5881e1e9e7ae79e26"; ExtractTo: "{app}\git"; Flags: uninstalldelete

@@ -1,0 +1,15 @@
+// EXPECTED TO FAIL: a misspelled [Setup] directive
+[Setup]
+AppName=Error Test
+AppVersion=1.0.0
+DefaultDirName={userpf}\ErrorTest
+OutputBaseFilename=ErrorTest
+OutputDir=out
+LicenseFile=..\LICENSE.txt
+UpgradeCode={2C274AB5-7D9F-49E4-83AF-0BB8C127E08D}
+AppPublisherr=Me
+
+
+
+[Files]
+Source: "..\payload\hello.txt"; DestDir: "{app}"

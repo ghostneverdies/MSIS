@@ -1,0 +1,16 @@
+// Test Theme Light Acrylic: light acrylic.
+[Setup]
+AppName=Test Theme Light Acrylic
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestThemeLightAcrylic
+OutputBaseFilename=MsisTestThemeLightAcrylic
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+Backdrop=acrylic
+Theme=light
+UpgradeCode={5A9CE7CF-9267-41F1-A6A8-AAF39FEF06D7}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

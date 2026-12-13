@@ -1,0 +1,19 @@
+﻿[Setup]
+AppName=Test Dual
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+PrivilegesRequired=lowest
+PrivilegesRequiredOverridesAllowed=dialog commandline
+DefaultDirName={autopf}\MsisTestDual
+DefaultGroupName=Msis Test Dual
+OutputBaseFilename=MsisTestDual
+OutputDir=out
+Compression=none
+LicenseFile=LICENSE.txt
+
+UpgradeCode={437B6B05-93ED-458F-8BA7-D210FFB54E86}
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion
+
+[Icons]
+Name: "{group}\Hello"; Filename: "{app}\hello.txt"

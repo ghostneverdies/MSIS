@@ -1,0 +1,15 @@
+// Style Acrylic: Acrylic backdrop, blurs what is behind the window.
+[Setup]
+AppName=Test Style Acrylic
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestStyleAcrylic
+OutputBaseFilename=MsisTestStyleAcrylic
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+Backdrop=acrylic
+UpgradeCode={BC18F8C7-DBEA-440B-8624-8AA7913CCCF9}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

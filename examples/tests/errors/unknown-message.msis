@@ -1,0 +1,16 @@
+// EXPECTED TO FAIL: a misspelled message name
+[Setup]
+AppName=Error Test
+AppVersion=1.0.0
+DefaultDirName={userpf}\ErrorTest
+OutputBaseFilename=ErrorTest
+OutputDir=out
+LicenseFile=..\LICENSE.txt
+UpgradeCode={633536A8-7E9B-45E9-A244-521AF7E87283}
+
+[Messages]
+WelcomTitle=Hi
+
+
+[Files]
+Source: "..\payload\hello.txt"; DestDir: "{app}"

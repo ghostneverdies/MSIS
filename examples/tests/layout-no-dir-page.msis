@@ -1,0 +1,15 @@
+// No Folder Page: The install location page is skipped.
+[Setup]
+AppName=Test No Folder Page
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestLayoutNoDirPage
+OutputBaseFilename=MsisTestLayoutNoDirPage
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+DisableDirPage=yes
+UpgradeCode={8D46314B-CBC9-475D-B1E1-9B90E11B312E}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

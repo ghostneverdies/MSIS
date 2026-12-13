@@ -1,0 +1,21 @@
+// Test Toggle Options: animated toggles on the options page.
+[Setup]
+AppName=Test Toggle Options
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestStyleToggle
+OutputBaseFilename=MsisTestStyleToggle
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+TaskStyle=toggle
+Backdrop=mica
+UpgradeCode={E65E9367-2739-42BF-A64A-F92E7FF00858}
+
+[Tasks]
+Name: desktopicon; Description: "Create a desktop icon"
+Name: startupicon; Description: "Start at login"; Flags: unchecked
+Name: extrafile; Description: "Install the extra file"; GroupDescription: "Optional"
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

@@ -1,0 +1,16 @@
+// EXPECTED TO FAIL: a finish option without text
+[Setup]
+AppName=Error Test
+AppVersion=1.0.0
+DefaultDirName={userpf}\ErrorTest
+OutputBaseFilename=ErrorTest
+OutputDir=out
+LicenseFile=..\LICENSE.txt
+UpgradeCode={82223E3D-CCBB-4FD9-9094-87DDA703011F}
+
+[Run]
+Filename: "notepad.exe"; Phase: finish
+
+
+[Files]
+Source: "..\payload\hello.txt"; DestDir: "{app}"

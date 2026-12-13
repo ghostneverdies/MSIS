@@ -1,0 +1,17 @@
+// EXPECTED TO FAIL: no finish page
+[Setup]
+AppName=Error Test
+AppVersion=1.0.0
+DefaultDirName={userpf}\ErrorTest
+OutputBaseFilename=ErrorTest
+OutputDir=out
+LicenseFile=..\LICENSE.txt
+UpgradeCode={09A7615E-47FA-4C22-ACCD-5D59AD446413}
+
+[Pages]
+Page: welcome
+Page: progress
+
+
+[Files]
+Source: "..\payload\hello.txt"; DestDir: "{app}"

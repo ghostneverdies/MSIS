@@ -1,0 +1,16 @@
+// Test Theme System: follows the Windows setting (same as leaving Theme out). Switch Windows between light and dark while it is open.
+[Setup]
+AppName=Test Theme System
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestThemeSystem
+OutputBaseFilename=MsisTestThemeSystem
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+Backdrop=mica
+Theme=system
+UpgradeCode={5BA4BD6D-960B-4100-BF8F-DF2030615A37}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

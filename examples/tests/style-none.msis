@@ -1,0 +1,15 @@
+// Style Solid: No backdrop, plain solid background.
+[Setup]
+AppName=Test Style Solid
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestStyleNone
+OutputBaseFilename=MsisTestStyleNone
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+Backdrop=none
+UpgradeCode={39B22C78-03FB-4A34-9C92-FE85E2D99C5C}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

@@ -1,0 +1,22 @@
+﻿[Setup]
+AppName=Test Basic
+AppVersion=1.2.3
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestBasic
+DefaultGroupName=Msis Test Basic
+OutputBaseFilename=MsisTestBasic
+OutputDir=out
+Compression=mszip
+Backdrop=mica
+ShowCloseButton=yes
+LicenseFile=LICENSE.txt
+Uninstallable=yes
+CreateUninstallRegKey=yes
+
+UpgradeCode={546DCD53-92BC-4310-B717-1A539C0138E6}
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion
+Source: "payload\readme.txt"; DestDir: "{app}"; Flags: ignoreversion
+
+[Dirs]
+Name: "{app}\logs"

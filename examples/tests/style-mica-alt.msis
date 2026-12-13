@@ -1,0 +1,15 @@
+// Style Mica Alt: Mica Alt backdrop, a stronger tint than Mica.
+[Setup]
+AppName=Test Style Mica Alt
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestStyleMicaAlt
+OutputBaseFilename=MsisTestStyleMicaAlt
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+Backdrop=micaalt
+UpgradeCode={C0366D5F-8C85-42DB-A873-65026081A821}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

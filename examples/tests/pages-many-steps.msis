@@ -1,0 +1,32 @@
+// Test Many Steps: 14 steps: the sidebar list must scroll by itself as you go (and show the last steps at the end).
+[Setup]
+AppName=Test Many Steps
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestPagesManySteps
+OutputBaseFilename=MsisTestPagesManySteps
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+Backdrop=mica
+UpgradeCode={40488611-19DB-4DB3-A474-8B9CED6BD23D}
+
+[Pages]
+Page: welcome
+Page: info; Id: step1; Title: "Step 1"; Step: "Step number 1"; Text: "This is step 1 of 14. The sidebar should scroll smoothly so the current step stays visible."
+Page: info; Id: step2; Title: "Step 2"; Step: "Step number 2"; Text: "This is step 2 of 14. The sidebar should scroll smoothly so the current step stays visible."
+Page: info; Id: step3; Title: "Step 3"; Step: "Step number 3"; Text: "This is step 3 of 14. The sidebar should scroll smoothly so the current step stays visible."
+Page: info; Id: step4; Title: "Step 4"; Step: "Step number 4"; Text: "This is step 4 of 14. The sidebar should scroll smoothly so the current step stays visible."
+Page: info; Id: step5; Title: "Step 5"; Step: "Step number 5"; Text: "This is step 5 of 14. The sidebar should scroll smoothly so the current step stays visible."
+Page: info; Id: step6; Title: "Step 6"; Step: "Step number 6"; Text: "This is step 6 of 14. The sidebar should scroll smoothly so the current step stays visible."
+Page: info; Id: step7; Title: "Step 7"; Step: "Step number 7"; Text: "This is step 7 of 14. The sidebar should scroll smoothly so the current step stays visible."
+Page: info; Id: step8; Title: "Step 8"; Step: "Step number 8"; Text: "This is step 8 of 14. The sidebar should scroll smoothly so the current step stays visible."
+Page: info; Id: step9; Title: "Step 9"; Step: "Step number 9"; Text: "This is step 9 of 14. The sidebar should scroll smoothly so the current step stays visible."
+Page: info; Id: step10; Title: "Step 10"; Step: "Step number 10"; Text: "This is step 10 of 14. The sidebar should scroll smoothly so the current step stays visible."
+Page: info; Id: step11; Title: "Step 11"; Step: "Step number 11"; Text: "This is step 11 of 14. The sidebar should scroll smoothly so the current step stays visible."
+Page: info; Id: step12; Title: "Step 12"; Step: "Step number 12"; Text: "This is step 12 of 14. The sidebar should scroll smoothly so the current step stays visible."
+Page: progress
+Page: finish
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

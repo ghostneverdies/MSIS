@@ -1,0 +1,16 @@
+// EXPECTED TO FAIL: a misspelled section name
+[Setup]
+AppName=Error Test
+AppVersion=1.0.0
+DefaultDirName={userpf}\ErrorTest
+OutputBaseFilename=ErrorTest
+OutputDir=out
+LicenseFile=..\LICENSE.txt
+UpgradeCode={7AC7FF2E-80B3-4391-B1A0-B05F7C03158A}
+
+[Mesages]
+WelcomeTitle=Hi
+
+
+[Files]
+Source: "..\payload\hello.txt"; DestDir: "{app}"

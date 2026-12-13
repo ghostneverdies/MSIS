@@ -1,0 +1,17 @@
+// Download Zip: Downloads a 2 MB zip, verifies it and extracts it to tool\.
+[Setup]
+AppName=Test Download Zip
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestDownloadExtract
+OutputBaseFilename=MsisTestDownloadExtract
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+UpgradeCode={21B37372-A26E-40CE-A5E6-2803B516CDD9}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion
+
+[Downloads]
+Url: "https://github.com/BurntSushi/ripgrep/releases/download/14.1.0/ripgrep-14.1.0-x86_64-pc-windows-msvc.zip"; Sha256: "fe4f75edfaa50f0d4fecbf47696b7629f3449c9c2c5a4da828753139e5a2e203"; ExtractTo: "{app}\tool"; Flags: uninstalldelete

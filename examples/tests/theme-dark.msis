@@ -1,0 +1,16 @@
+// Test Theme Dark: always dark, even if Windows is in light mode.
+[Setup]
+AppName=Test Theme Dark
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestThemeDark
+OutputBaseFilename=MsisTestThemeDark
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+Backdrop=mica
+Theme=dark
+UpgradeCode={825980D9-6A88-4C58-A7E6-F0357461EA18}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

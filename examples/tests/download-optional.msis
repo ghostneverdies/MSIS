@@ -1,0 +1,17 @@
+// Optional Download: A missing file is ignored and the install still succeeds.
+[Setup]
+AppName=Test Optional Download
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestDownloadOptional
+OutputBaseFilename=MsisTestDownloadOptional
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+UpgradeCode={52807540-B1FD-4900-98D0-847CE192FCF3}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion
+
+[Downloads]
+Url: "https://raw.githubusercontent.com/git/git/v2.45.0/no-such-file"; DestName: "missing.bin"; DestDir: "{app}"; Flags: ignorefailure

@@ -1,0 +1,10 @@
+LIBRARY msisui
+EXPORTS
+    InitializeEmbeddedUI
+    EmbeddedUIHandler
+    ShutdownEmbeddedUI
+    MsisRun
+    MsisDownloadPrepare
+    MsisDownload
+    MsisDownloadRollback
+    MsisRemoveTree

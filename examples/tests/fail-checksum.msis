@@ -1,0 +1,17 @@
+// Bad Checksum: EXPECTED TO FAIL: wrong SHA-256, so setup shows the error page and rolls back.
+[Setup]
+AppName=Test Bad Checksum
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestFailChecksum
+OutputBaseFilename=MsisTestFailChecksum
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+UpgradeCode={87C3B0EF-AFD7-4D55-866F-60AA12D6C083}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion
+
+[Downloads]
+Url: "https://raw.githubusercontent.com/git/git/v2.45.0/COPYING"; DestName: "COPYING.txt"; DestDir: "{app}"; Sha256: "0000000000000000000000000000000000000000000000000000000000000000"; Flags: keepfile

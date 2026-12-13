@@ -1,0 +1,16 @@
+// EXPECTED TO FAIL: a message that is too long for the window
+[Setup]
+AppName=Error Test
+AppVersion=1.0.0
+DefaultDirName={userpf}\ErrorTest
+OutputBaseFilename=ErrorTest
+OutputDir=out
+LicenseFile=..\LICENSE.txt
+UpgradeCode={65BC7F2F-1A35-4657-BE51-5159D65C4247}
+
+[Messages]
+InstallingTitle=Carefully cooking {app} with lots of love and attention
+
+
+[Files]
+Source: "..\payload\hello.txt"; DestDir: "{app}"

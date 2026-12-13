@@ -1,0 +1,27 @@
+// Test Reordered Pages: license first, then welcome, no location page.
+[Setup]
+AppName=Test Reordered Pages
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestPagesReordered
+OutputBaseFilename=MsisTestPagesReordered
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+Backdrop=acrylic
+UpgradeCode={DCB898B7-BAF7-4FC3-ADAE-3910166A036D}
+
+[Pages]
+Page: license
+Page: welcome
+Page: options
+Page: progress
+Page: finish
+
+[Tasks]
+Name: desktopicon; Description: "Create a desktop icon"
+Name: startupicon; Description: "Start at login"; Flags: unchecked
+Name: extrafile; Description: "Install the extra file"; GroupDescription: "Optional"
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

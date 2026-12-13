@@ -1,0 +1,36 @@
+// Test Cooking: all of the wizard text is changed; also check Back/Cancel/Close buttons.
+[Setup]
+AppName=Test Cooking
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestMessagesCustom
+OutputBaseFilename=MsisTestMessagesCustom
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+Backdrop=mica
+UpgradeCode={604AC4F9-3E64-486A-8170-01F02D1F471E}
+
+[Messages]
+WelcomeTitle=Welcome, chef
+WelcomeSubtitle=Let us cook {app} {version}
+WelcomeText=We are about to cook {app}.\n\nPlease do not open the oven door.\n\nPress Start to begin.
+InstallingTitle=Cooking {app}
+InstallingSubtitle=Stirring the pot
+InstallingStatus=Heating the pan
+FinishTitle=Bon appetit
+FinishSubtitle=Dinner is served.
+FinishHeading={app} is ready to eat
+ButtonInstall=Start cooking
+ButtonNext=Continue
+ButtonBack=Previous
+ButtonCancel=Abort
+ButtonClose=Eat
+StepWelcome=Hello
+StepLicense=Fine print
+StepLocation=Kitchen
+StepInstall=Cooking
+StepFinish=Served
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

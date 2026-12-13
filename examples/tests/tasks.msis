@@ -1,0 +1,29 @@
+﻿[Setup]
+AppName=Test Tasks
+AppVersion=2.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestTasks
+DefaultGroupName=Msis Test Tasks
+OutputBaseFilename=MsisTestTasks
+OutputDir=out
+Compression=lzx
+Backdrop=acrylic
+LicenseFile=LICENSE.txt
+
+UpgradeCode={C1585EC6-0F48-4AC4-9617-9EE7671BE5CE}
+[Tasks]
+Name: desktopicon; Description: "Create a desktop icon"
+Name: startupicon; Description: "Start at login"; Flags: unchecked
+Name: extrafile; Description: "Install extra file"; GroupDescription: "Optional"
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion
+Source: "payload\readme.txt"; DestDir: "{app}"; Tasks: extrafile; Flags: ignoreversion
+
+[Icons]
+Name: "{group}\Hello"; Filename: "{app}\hello.txt"
+Name: "{desktop}\Hello"; Filename: "{app}\hello.txt"; Tasks: desktopicon
+
+[Registry]
+Root: HKCU; Subkey: "Software\MsisTests\Tasks"; ValueName: "InstallDir"; ValueType: string; ValueData: "{app}"
+Root: HKCU; Subkey: "Software\MsisTests\Tasks"; ValueName: "Version"; ValueType: string; ValueData: "2.0.0"

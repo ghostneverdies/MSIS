@@ -1,0 +1,16 @@
+// EXPECTED TO FAIL: an unknown {placeholder}
+[Setup]
+AppName=Error Test
+AppVersion=1.0.0
+DefaultDirName={userpf}\ErrorTest
+OutputBaseFilename=ErrorTest
+OutputDir=out
+LicenseFile=..\LICENSE.txt
+UpgradeCode={76ABFCA2-9C87-4BD4-8553-C03E531BA7DD}
+
+[Messages]
+WelcomeTitle=Welcome to {appname}
+
+
+[Files]
+Source: "..\payload\hello.txt"; DestDir: "{app}"

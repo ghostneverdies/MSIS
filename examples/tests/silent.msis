@@ -1,0 +1,14 @@
+// Silent: Installs with no window (build.bat passes --silent).
+[Setup]
+AppName=Test Silent
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestSilent
+OutputBaseFilename=MsisTestSilent
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+UpgradeCode={A8236FF4-7C25-4402-B304-0899FB6987E0}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

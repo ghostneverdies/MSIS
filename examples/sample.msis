@@ -1,0 +1,105 @@
+/*
+  sample.msis - Sample installer script.
+
+  // Runs to the end of this line.
+  Slash-star starts a block comment. Star-slash ends it.
+  Block comments don't nest.
+
+  Semicolons split fields. They are not comments.
+*/
+
+[Setup]
+// Shown by the installer.
+AppName=Sample
+AppVersion=1.0.0
+AppPublisher=Sample Publisher
+AppIcon=assets\sample.ico // Setup and Add/Remove Programs icon.
+
+// Install mode. lowest = no admin rights needed. With the dialog line below, setup asks the user:
+// "Just me" (no admin) or "Everyone on this PC" (Windows asks for permission).
+// PrivilegesRequired=admin always elevates and cannot be combined with the dialog (compile error).
+// {autopf} = %LOCALAPPDATA%\Programs for "Just me", Program Files for "Everyone".
+PrivilegesRequired=lowest
+PrivilegesRequiredOverridesAllowed=dialog
+DefaultDirName={autopf}\Sample
+DefaultGroupName=Sample
+UpgradeCode={BDF9B2A5-6189-48E9-AD54-CA00F720C3AC}
+OutputBaseFilename=Sample-Setup
+OutputDir=out
+Compression=lzma // Compressed payload.
+Backdrop=mica // Falls back to Acrylic on older Windows.
+ShowCloseButton=yes
+LicenseFile=LICENSE.txt
+Uninstallable=yes
+CreateUninstallRegKey=yes
+
+TaskStyle=checkbox // checkbox (animated checkboxes, default) or toggle (switches) on the options page.
+
+// ---------------------------------------------------------------------------------------------
+// The wizard flow, in order. Delete a line to drop that page, move lines to reorder them.
+//   scope    "Just me / Everyone" (only shown when PrivilegesRequiredOverridesAllowed=dialog)
+//   welcome  welcome message          license   license text + accept box (can appear several times)
+//   options  the [Tasks] checkboxes   location  install folder
+//   progress install progress         finish    done, with the checkboxes from [Run] ... Phase: finish
+// Also available: info (a text page), ready (summary), and several progress pages (see tests\pages-*.msis).
+// Every page accepts Title:, Subtitle: and Step: (the sidebar name, or Step: none to hide it).
+[Pages]
+Page: scope
+Page: welcome
+Page: license
+Page: options
+Page: location
+Page: progress
+Page: finish
+
+// ---------------------------------------------------------------------------------------------
+// Change any wizard text. Placeholders: {app} {version} {publisher} {dir}. \n is a line break.
+// Setup stops with an error if a text is too long for the window.
+[Messages]
+WelcomeText=This wizard will guide you through the installation of {app} {version}.\n\nIt is recommended that you close all other applications before you continue.\n\nClick Next to continue, or Cancel to exit Setup.
+// InstallingTitle=Installing {app}
+// RepairingTitle=Repairing {app}
+// FinishHeading={app} is installed
+// ButtonInstall=Install
+
+[Tasks]
+// Tasks are the checkboxes on the options page. Use Flags: unchecked to start one off.
+Name: desktopicon; Description: "Add a Sample desktop shortcut"
+Name: startupicon; Description: "Start Sample when Windows starts"; Flags: unchecked
+
+[Files]
+// Semicolons split fields here too.
+Source: "payload\sample.exe"; DestDir: "{app}"; Flags: ignoreversion
+Source: "payload\readme.txt"; DestDir: "{app}"; Flags: ignoreversion
+
+[Dirs]
+Name: "{app}\logs"
+
+[Icons]
+Name: "{group}\Sample"; Filename: "{app}\sample.exe"; IconFilename: "{app}\sample.exe"
+Name: "{desktop}\Sample"; Filename: "{app}\sample.exe"; Tasks: desktopicon; Flags: desktopicon
+Name: "{startup}\Sample"; Filename: "{app}\sample.exe"; Tasks: startupicon
+
+[Registry]
+Root: HKA; /* HKCU for just-me, HKLM for everyone */ Subkey: "Software\Sample Publisher\Sample"; ValueName: "InstallDir"; ValueType: string; ValueData: "{app}"
+
+[Run]
+Filename: "{app}\sample.exe"; Parameters: "--initialize"; Phase: install; Wait: yes; Flags: runhidden
+
+// Phase: finish = a checkbox on the last page. It runs when the user presses Close (Flags: unchecked starts it off).
+Filename: "{app}\sample.exe"; Phase: finish; Description: "Open Sample"
+Filename: "{app}\readme.txt"; Phase: finish; Description: "Show the readme"; Flags: unchecked
+
+[UninstallRun]
+Filename: "{app}\sample.exe"; Parameters: "--cleanup"; Wait: yes; Flags: runhidden
+
+// ---------------------------------------------------------------------------------------------
+// Downloads (run during install, after files are copied, before [Run] commands). Uses Windows' own curl.exe/tar.exe.
+// Progress, errors, SHA-256 verification, extraction and rollback are handled by setup.
+//
+// [Downloads]
+// Url: "https://example.com/redist/runtime-1.2.zip"; DestName: "runtime.zip"; Sha256: "<64 hex characters>"; ExtractTo: "{app}\runtime"; Flags: uninstalldelete
+// Url: "https://example.com/vc_redist.x64.exe"; DestDir: "{tmp}"; Sha256: "<64 hex characters>"
+//
+// [Run]
+// Filename: "{tmp}\vc_redist.x64.exe"; Parameters: "/quiet /norestart"; Phase: install; Wait: yes; Flags: runhidden

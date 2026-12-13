@@ -1,0 +1,54 @@
+Release notes (test)
+
+- Added custom wizard pages.
+- Added animated checkboxes.
+- Change number 3, long enough to need scrolling in the window.
+- Change number 4, long enough to need scrolling in the window.
+- Change number 5, long enough to need scrolling in the window.
+- Change number 6, long enough to need scrolling in the window.
+- Change number 7, long enough to need scrolling in the window.
+- Change number 8, long enough to need scrolling in the window.
+- Change number 9, long enough to need scrolling in the window.
+- Change number 10, long enough to need scrolling in the window.
+- Change number 11, long enough to need scrolling in the window.
+- Change number 12, long enough to need scrolling in the window.
+- Change number 13, long enough to need scrolling in the window.
+- Change number 14, long enough to need scrolling in the window.
+- Change number 15, long enough to need scrolling in the window.
+- Change number 16, long enough to need scrolling in the window.
+- Change number 17, long enough to need scrolling in the window.
+- Change number 18, long enough to need scrolling in the window.
+- Change number 19, long enough to need scrolling in the window.
+- Change number 20, long enough to need scrolling in the window.
+- Change number 21, long enough to need scrolling in the window.
+- Change number 22, long enough to need scrolling in the window.
+- Change number 23, long enough to need scrolling in the window.
+- Change number 24, long enough to need scrolling in the window.
+- Change number 25, long enough to need scrolling in the window.
+- Change number 26, long enough to need scrolling in the window.
+- Change number 27, long enough to need scrolling in the window.
+- Change number 28, long enough to need scrolling in the window.
+- Change number 29, long enough to need scrolling in the window.
+- Change number 30, long enough to need scrolling in the window.
+- Change number 31, long enough to need scrolling in the window.
+- Change number 32, long enough to need scrolling in the window.
+- Change number 33, long enough to need scrolling in the window.
+- Change number 34, long enough to need scrolling in the window.
+- Change number 35, long enough to need scrolling in the window.
+- Change number 36, long enough to need scrolling in the window.
+- Change number 37, long enough to need scrolling in the window.
+- Change number 38, long enough to need scrolling in the window.
+- Change number 39, long enough to need scrolling in the window.
+- Change number 40, long enough to need scrolling in the window.
+- Change number 41, long enough to need scrolling in the window.
+- Change number 42, long enough to need scrolling in the window.
+- Change number 43, long enough to need scrolling in the window.
+- Change number 44, long enough to need scrolling in the window.
+- Change number 45, long enough to need scrolling in the window.
+- Change number 46, long enough to need scrolling in the window.
+- Change number 47, long enough to need scrolling in the window.
+- Change number 48, long enough to need scrolling in the window.
+- Change number 49, long enough to need scrolling in the window.
+- Change number 50, long enough to need scrolling in the window.
+- Change number 51, long enough to need scrolling in the window.
+- Change number 52, long enough to need scrolling in the window.

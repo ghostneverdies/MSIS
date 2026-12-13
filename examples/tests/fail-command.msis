@@ -1,0 +1,17 @@
+// Failing Command: EXPECTED TO FAIL: a command exits with code 1, so setup rolls back.
+[Setup]
+AppName=Test Failing Command
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestFailCommand
+OutputBaseFilename=MsisTestFailCommand
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+UpgradeCode={2FE3C802-0F9A-4599-9491-3170CB147A5B}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion
+
+[Run]
+Filename: "cmd.exe"; Parameters: "/c exit 1"; Phase: install; Wait: yes; Flags: runhidden

@@ -1,0 +1,19 @@
+// EXPECTED TO FAIL: a license page whose file does not exist
+[Setup]
+AppName=Error Test
+AppVersion=1.0.0
+DefaultDirName={userpf}\ErrorTest
+OutputBaseFilename=ErrorTest
+OutputDir=out
+LicenseFile=..\LICENSE.txt
+UpgradeCode={0A5D65F0-8A6E-420E-B547-2D9CD2389371}
+
+[Pages]
+Page: welcome
+Page: license; File: "nope.txt"
+Page: progress
+Page: finish
+
+
+[Files]
+Source: "..\payload\hello.txt"; DestDir: "{app}"

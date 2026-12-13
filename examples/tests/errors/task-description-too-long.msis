@@ -1,0 +1,16 @@
+// EXPECTED TO FAIL: a task description that is too long
+[Setup]
+AppName=Error Test
+AppVersion=1.0.0
+DefaultDirName={userpf}\ErrorTest
+OutputBaseFilename=ErrorTest
+OutputDir=out
+LicenseFile=..\LICENSE.txt
+UpgradeCode={B8B5ECD7-09DF-42BD-8B44-F3B62D754840}
+
+[Tasks]
+Name: x; Description: "This description is far too long to fit next to its checkbox in the options page of the wizard window"
+
+
+[Files]
+Source: "..\payload\hello.txt"; DestDir: "{app}"

@@ -1,0 +1,15 @@
+// EXPECTED TO FAIL: an unknown theme
+[Setup]
+AppName=Error Test
+AppVersion=1.0.0
+DefaultDirName={userpf}\ErrorTest
+OutputBaseFilename=ErrorTest
+OutputDir=out
+LicenseFile=..\LICENSE.txt
+UpgradeCode={369C4DD0-26D0-4323-BAF4-DEBCB3AF05A7}
+Theme=dim
+
+
+
+[Files]
+Source: "..\payload\hello.txt"; DestDir: "{app}"

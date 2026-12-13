@@ -1,0 +1,15 @@
+// No Close Button: Close button is disabled.
+[Setup]
+AppName=Test No Close Button
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestLayoutNoCloseButton
+OutputBaseFilename=MsisTestLayoutNoCloseButton
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+ShowCloseButton=no
+UpgradeCode={5795D2FE-BCCD-421A-8F59-54876BCAC9CE}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

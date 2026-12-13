@@ -1,0 +1,18 @@
+// EXPECTED TO FAIL: a misspelled page type
+[Setup]
+AppName=Error Test
+AppVersion=1.0.0
+DefaultDirName={userpf}\ErrorTest
+OutputBaseFilename=ErrorTest
+OutputDir=out
+LicenseFile=..\LICENSE.txt
+UpgradeCode={2CD10DAC-DFDC-4C83-AED1-1C8A0A57B357}
+
+[Pages]
+Page: welcom
+Page: progress
+Page: finish
+
+
+[Files]
+Source: "..\payload\hello.txt"; DestDir: "{app}"

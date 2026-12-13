@@ -1,0 +1,22 @@
+// Test Info Pages: two read-only text pages (one from a file, one inline).
+[Setup]
+AppName=Test Info Pages
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestPagesInfo
+OutputBaseFilename=MsisTestPagesInfo
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+Backdrop=mica
+UpgradeCode={A57D6A37-79A0-42A7-81B6-EE82931CF717}
+
+[Pages]
+Page: welcome
+Page: info; Id: notes; File: "payload\notes.txt"; Title: "Release notes"; Subtitle: "What is new in {app}"
+Page: info; Id: tips; Title: "Before you start"; Step: "Tips"; Text: "Close other programs first.\n\nSetup takes about a minute."
+Page: progress
+Page: finish
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

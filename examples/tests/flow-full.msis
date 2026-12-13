@@ -1,0 +1,34 @@
+// Test Full Flow: install-for, welcome, license, options, install, finish. Finish has two options.
+[Setup]
+AppName=Test Full Flow
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={autopf}\MsisTestFlowFull
+OutputBaseFilename=MsisTestFlowFull
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+Backdrop=mica
+PrivilegesRequired=lowest
+PrivilegesRequiredOverridesAllowed=dialog
+UpgradeCode={412D42F7-916D-4586-BFC8-F0592A723300}
+
+[Pages]
+Page: scope
+Page: welcome
+Page: license
+Page: options
+Page: progress
+Page: finish
+
+[Tasks]
+Name: desktopicon; Description: "Create a desktop icon"
+Name: startupicon; Description: "Start at login"; Flags: unchecked
+Name: extrafile; Description: "Install the extra file"; GroupDescription: "Optional"
+
+[Run]
+Filename: "notepad.exe"; Parameters: "{app}\hello.txt"; Phase: finish; Description: "Open hello.txt in Notepad"
+Filename: "{app}\hello.txt"; Phase: finish; Description: "Open it with the default app"; Flags: unchecked
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

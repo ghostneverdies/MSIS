@@ -1,0 +1,16 @@
+// No Sidebar Acrylic: No sidebar over Acrylic.
+[Setup]
+AppName=Test No Sidebar Acrylic
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestLayoutNoSidebarAcrylic
+OutputBaseFilename=MsisTestLayoutNoSidebarAcrylic
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+ShowSidebar=no
+Backdrop=acrylic
+UpgradeCode={A2E5C242-8C07-47BD-9E3B-6B108CAEF1E1}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

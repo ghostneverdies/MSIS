@@ -1,0 +1,23 @@
+// Test Two Licenses: two license pages; each needs its own accept box; scroll with the wheel and check it glides.
+[Setup]
+AppName=Test Two Licenses
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestPagesMultiLicense
+OutputBaseFilename=MsisTestPagesMultiLicense
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+Backdrop=mica
+UpgradeCode={EE7DCEBD-7040-4A17-9984-06DD2844E669}
+
+[Pages]
+Page: welcome
+Page: license; Id: eula; Title: "License agreement"; Subtitle: "Part 1 of 2"
+Page: license; Id: terms; File: "payload\terms.txt"; Title: "Terms of use"; Subtitle: "Part 2 of 2"; Step: "Terms"
+Page: location
+Page: progress
+Page: finish
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

@@ -1,0 +1,16 @@
+// Test Acrylic Dark Tint: acrylic darkened by 65% (BackdropTint=65); compare with style-acrylic (35%).
+[Setup]
+AppName=Test Acrylic Dark Tint
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestStyleAcrylicDark
+OutputBaseFilename=MsisTestStyleAcrylicDark
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+Backdrop=acrylic
+BackdropTint=65
+UpgradeCode={61E8C6F9-C46E-4525-8800-3414B0FDE86E}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

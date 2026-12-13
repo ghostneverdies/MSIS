@@ -1,0 +1,17 @@
+// File Tree: Copies a folder with subfolders and creates an empty logs folder.
+[Setup]
+AppName=Test File Tree
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestFilesTree
+OutputBaseFilename=MsisTestFilesTree
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+UpgradeCode={48FC5C50-02F5-4E1F-B4E9-3108CF722854}
+
+[Files]
+Source: "payload\tree\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs
+
+[Dirs]
+Name: "{app}\logs"

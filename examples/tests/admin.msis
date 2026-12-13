@@ -1,0 +1,14 @@
+﻿[Setup]
+AppName=Test Admin
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+PrivilegesRequired=admin
+DefaultDirName={commonpf}\MsisTestAdmin
+DefaultGroupName=Msis Test Admin
+OutputBaseFilename=MsisTestAdmin
+OutputDir=out
+Compression=mszip
+
+UpgradeCode={5BA1A368-5F0D-4E1E-97CB-F55C4F8476A6}
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

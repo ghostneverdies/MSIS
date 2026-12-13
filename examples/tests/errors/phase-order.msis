@@ -1,0 +1,19 @@
+// EXPECTED TO FAIL: progress phases out of order
+[Setup]
+AppName=Error Test
+AppVersion=1.0.0
+DefaultDirName={userpf}\ErrorTest
+OutputBaseFilename=ErrorTest
+OutputDir=out
+LicenseFile=..\LICENSE.txt
+UpgradeCode={F58B88A2-038D-4E68-B6E7-0490B7D4C593}
+
+[Pages]
+Page: welcome
+Page: progress; Id: a; Phase: commands
+Page: progress; Id: b; Phase: files
+Page: finish
+
+
+[Files]
+Source: "..\payload\hello.txt"; DestDir: "{app}"

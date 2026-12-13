@@ -1,0 +1,33 @@
+// Test Pages No Sidebar: custom pages with the sidebar removed.
+[Setup]
+AppName=Test Pages No Sidebar
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestPagesNoSidebar
+OutputBaseFilename=MsisTestPagesNoSidebar
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+ShowSidebar=no
+Backdrop=mica
+UpgradeCode={DCC90CD5-41A4-4F89-A51A-F707A3BB0CA1}
+
+[Pages]
+Page: welcome
+Page: license
+Page: info; Id: notes; File: "payload\notes.txt"; Title: "Release notes"
+Page: options
+Page: progress
+Page: finish
+
+[Tasks]
+Name: desktopicon; Description: "Create a desktop icon"
+Name: startupicon; Description: "Start at login"; Flags: unchecked
+Name: extrafile; Description: "Install the extra file"; GroupDescription: "Optional"
+
+[Run]
+Filename: "notepad.exe"; Parameters: "{app}\hello.txt"; Phase: finish; Description: "Open hello.txt in Notepad"
+Filename: "{app}\hello.txt"; Phase: finish; Description: "Open it with the default app"; Flags: unchecked
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

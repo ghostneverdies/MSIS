@@ -1,0 +1,28 @@
+// Test Split Progress: the install moves through three progress pages: files, downloads, commands.
+[Setup]
+AppName=Test Split Progress
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestPagesSplitProgress
+OutputBaseFilename=MsisTestPagesSplitProgress
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+Backdrop=mica
+UpgradeCode={79875695-DD57-4930-8932-66B387F9D5F1}
+
+[Pages]
+Page: welcome
+Page: progress; Id: copy; Phase: files; Title: "Copying files"; Step: "Install"
+Page: progress; Id: deps; Phase: downloads; Title: "Downloading dependencies"; Subtitle: "This can take a minute"; Step: "Dependencies"
+Page: progress; Id: setup; Phase: commands; Title: "Configuring {app}"; Step: "Configure"
+Page: finish
+
+[Downloads]
+Url: "https://github.com/git-for-windows/git/releases/download/v2.45.0.windows.1/MinGit-2.45.0-64-bit.zip"; Sha256: "f607bbd459bae73369e6509fe849c4c48152f4d33b0021d5881e1e9e7ae79e26"; ExtractTo: "{app}\git"; Flags: uninstalldelete
+
+[Run]
+Filename: "cmd.exe"; Parameters: "/c ping -n 5 127.0.0.1 >nul"; Phase: install; Description: "Configuring"; Wait: yes; Flags: runhidden
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

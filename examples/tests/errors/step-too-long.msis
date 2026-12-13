@@ -1,0 +1,18 @@
+// EXPECTED TO FAIL: a sidebar step name that does not fit
+[Setup]
+AppName=Error Test
+AppVersion=1.0.0
+DefaultDirName={userpf}\ErrorTest
+OutputBaseFilename=ErrorTest
+OutputDir=out
+LicenseFile=..\LICENSE.txt
+UpgradeCode={AEBAE89C-4C65-42E1-8AA8-1947B7FC96A4}
+
+[Pages]
+Page: welcome; Step: "A very long name for a sidebar step"
+Page: progress
+Page: finish
+
+
+[Files]
+Source: "..\payload\hello.txt"; DestDir: "{app}"

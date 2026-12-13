@@ -1,0 +1,19 @@
+// EXPECTED TO FAIL: a page placed between progress and finish
+[Setup]
+AppName=Error Test
+AppVersion=1.0.0
+DefaultDirName={userpf}\ErrorTest
+OutputBaseFilename=ErrorTest
+OutputDir=out
+LicenseFile=..\LICENSE.txt
+UpgradeCode={CF07E03D-686F-4DCA-A350-6526EFF62703}
+
+[Pages]
+Page: welcome
+Page: progress
+Page: info; Text: "x"
+Page: finish
+
+
+[Files]
+Source: "..\payload\hello.txt"; DestDir: "{app}"

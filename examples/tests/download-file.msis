@@ -1,0 +1,17 @@
+// Download File: Downloads one file, verifies SHA-256 and keeps it in the install folder.
+[Setup]
+AppName=Test Download File
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestDownloadFile
+OutputBaseFilename=MsisTestDownloadFile
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+UpgradeCode={A7469000-D331-40B1-9389-CD4A001B954C}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion
+
+[Downloads]
+Url: "https://raw.githubusercontent.com/git/git/v2.45.0/COPYING"; DestName: "COPYING.txt"; DestDir: "{app}"; Sha256: "5b2198d1645f767585e8a88ac0499b04472164c0d2da22e75ecf97ef443ab32e"; Flags: keepfile

@@ -1,0 +1,16 @@
+// No Sidebar Mica: No sidebar or step list; app info at the top right.
+[Setup]
+AppName=Test No Sidebar Mica
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestLayoutNoSidebarMica
+OutputBaseFilename=MsisTestLayoutNoSidebarMica
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+ShowSidebar=no
+Backdrop=mica
+UpgradeCode={251F080F-2CE5-4424-B165-644A3698D1C3}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

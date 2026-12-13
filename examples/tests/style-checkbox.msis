@@ -1,0 +1,21 @@
+// Test Checkbox Options: animated checkboxes on the options page.
+[Setup]
+AppName=Test Checkbox Options
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestStyleCheckbox
+OutputBaseFilename=MsisTestStyleCheckbox
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+TaskStyle=checkbox
+Backdrop=mica
+UpgradeCode={B90C35B2-575B-4EF6-9BFE-718F98415AEC}
+
+[Tasks]
+Name: desktopicon; Description: "Create a desktop icon"
+Name: startupicon; Description: "Start at login"; Flags: unchecked
+Name: extrafile; Description: "Install the extra file"; GroupDescription: "Optional"
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion

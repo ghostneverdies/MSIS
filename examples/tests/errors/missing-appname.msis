@@ -1,0 +1,11 @@
+// EXPECTED TO FAIL: a required [Setup] directive is missing
+[Setup]
+AppVersion=1.0.0
+DefaultDirName={userpf}\ErrorTest
+OutputBaseFilename=ErrorTest
+UpgradeCode={9AE79F50-696C-4042-A6D9-1272828D45F8}
+
+
+
+[Files]
+Source: "..\payload\hello.txt"; DestDir: "{app}"

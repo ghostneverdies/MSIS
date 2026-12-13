@@ -1,0 +1,15 @@
+// Style Mica: Mica backdrop, subtle wallpaper tint.
+[Setup]
+AppName=Test Style Mica
+AppVersion=1.0.0
+AppPublisher=Msis Tests
+DefaultDirName={userpf}\MsisTestStyleMica
+OutputBaseFilename=MsisTestStyleMica
+OutputDir=out
+AppIcon=sample.ico
+LicenseFile=LICENSE.txt
+Backdrop=mica
+UpgradeCode={01CC07A1-DD0E-4664-9AE0-AC61BC50A1AC}
+
+[Files]
+Source: "payload\hello.txt"; DestDir: "{app}"; Flags: ignoreversion
