@@ -1,0 +1,6 @@
+*.obj
+*.dll
+*.exp
+*.msi
+*.exe
+*.lib
